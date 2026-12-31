@@ -1,0 +1,41 @@
+{
+  "api": 1,
+  "id": "mardo.optics-lens-raytrace",
+  "name": "Optical Bench Studio",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Trace glass surfaces with Snell’s law, inspect ABCD cardinal points, dispersion and depth of field, and copy an offline SVG optical bench.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown",
+    "*.mdown",
+    "*.txt"
+  ],
+  "permissions": [
+    "clipboard"
+  ],
+  "commands": [
+    {
+      "id": "optics-studio",
+      "title": "Optics · Open Optical Bench Studio"
+    },
+    {
+      "id": "optics-svg",
+      "title": "Optics · Copy studio SVG"
+    },
+    {
+      "id": "optics-report",
+      "title": "Optics · Copy calculation report"
+    },
+    {
+      "id": "optics-csv",
+      "title": "Optics · Copy ray paths as CSV"
+    },
+    {
+      "id": "optics-example",
+      "title": "Optics · Copy example block"
+    }
+  ]
+}

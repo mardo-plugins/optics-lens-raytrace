@@ -1,0 +1,13 @@
+{
+  "name": "mardo.optics-lens-raytrace",
+  "version": "0.9.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs",
+    "bench": "node test/bench.mjs --time",
+    "verify": "node test/verify.mjs"
+  }
+}
